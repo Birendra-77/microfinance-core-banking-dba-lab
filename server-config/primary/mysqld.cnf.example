@@ -1,0 +1,11 @@
+# /etc/mysql/mysql.conf.d/mysqld.cnf  (relevant lines) - mf-db-primary
+[mysqld]
+bind-address             = 192.168.56.10
+server-id                = 1
+log_bin                  = /var/log/mysql/mysql-bin.log
+gtid_mode                = ON
+enforce_gtid_consistency = ON
+log_replica_updates      = ON
+slow_query_log           = ON
+long_query_time          = 1
+slow_query_log_file      = /var/lib/mysql/mf-db-primary-slow.log

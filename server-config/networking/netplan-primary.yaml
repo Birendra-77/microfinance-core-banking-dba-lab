@@ -1,0 +1,16 @@
+# /etc/netplan/00-installer-config.yaml - mf-db-primary
+# Matches the real file shown in screenshots/original/02-netplan-host-only-static-ip.png
+network:
+  ethernets:
+    enp0s3:
+      dhcp4: true
+      dhcp6: true
+      match:
+        macaddress: 08:00:27:98:49:e8
+      set-name: enp0s3
+    enp0s8:
+      dhcp4: false
+      dhcp6: false
+      addresses:
+        - 192.168.56.10/24
+  version: 2
