@@ -76,7 +76,7 @@ mysql -u root -p < database/schema/02_create_tables.sql
 mysql -u root -p < database/sample-data/01_sample_data.sql
 mysql -u root -p < database/procedures/01_stored_procedures.sql
 mysql -u root -p < database/transactions/01_opening_deposits.sql
-mysql -u root -p < security/01_roles_and_users.sql   # change the placeholder passwords first
+mysql -u root -p < security/01_roles_and_users.sql   
 ```
 
 Then run the files in `tests/`. Passwords in this repository are placeholders; use your own and never commit real ones.
