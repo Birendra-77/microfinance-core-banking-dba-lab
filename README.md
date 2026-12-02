@@ -81,7 +81,7 @@ mysql -u root -p < security/01_roles_and_users.sql   # change the placeholder pa
 
 Then run the files in `tests/`. Passwords in this repository are placeholders; use your own and never commit real ones.
 
-## Limitations (stated honestly)
+## Limitations 
 
 - Lab environment on virtual machines, not production hardware.
 - Failover was **manual**. There is no automatic failover or high-availability tooling.
@@ -89,10 +89,6 @@ Then run the files in `tests/`. Passwords in this repository are placeholders; u
 - Monitoring uses local Bash scripts and logs; there is no external alerting.
 
 See [docs/limitations-and-future-work.md](docs/limitations-and-future-work.md).
-
-## Evidence policy
-
-Terminal evidence in `screenshots/original/` consists of genuine, unedited screenshots captured during the lab. Where a milestone has no screenshot yet, it is marked as still to be added. Command text is never edited or embellished.
 
 ## Author
 
